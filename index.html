@@ -2,11 +2,37 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-eidth, initial-scale=1.0">
     <title>Mi Proyecto Web</title>
 </head>
 <body>
     <h1>Bienvenido/a a mi sitio web<h1>
     <p>Este es un proyecto para aprender Git y GitHub.</p>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form action="#" method"post">
+            <fieldset>
+                <legend>Enviame un mensaje</legend>
+
+                <p>
+                   <label for="nombre">Nombre:</label><br>
+                   <input type="text" id="nombre" name="nombre" required>
+                </p>
+
+                <p>
+                   <label for="correo">Correo electrónico:</label><br>
+                   <input type="email" id="correo" name="correo" required>
+                </p>
+
+                <p>
+                   <label for="mensaje">Mensaje:</label><br>
+                   <textarea id="mensaje" name="mensaje" rows="4" cols="35" required></textarea>
+                </p>
+
+                <button type="submit">Enviar consulta</button>
+            </fieldset>
+        </form>
+    </section>
 </body>
 </html>
